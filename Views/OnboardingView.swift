@@ -14,7 +14,7 @@ struct OnboardingView: View {
             
             VStack(spacing: 40) {
                 
-                Text("Welcome to ClearSight AI")
+                Text("Welcome to AuraCam")
                     .font(.largeTitle)
                     .fontWeight(.heavy)
                     .foregroundColor(.white)

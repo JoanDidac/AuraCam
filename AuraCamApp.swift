@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct ClearSightAIApp: App {
+struct AuraCamApp: App {
     @StateObject private var appState = AppState()
     
     var body: some Scene {
